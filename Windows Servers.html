@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identity & Access Management (Active Directory)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="portfolio-header">
+        <div class="texte-avec-ligne-verticale" style="margin-left:16px; margin-top: 22px; height:45px">
+            <p class="portfolio-header-title">wandji jordan</p>
+        </div> 
+        <a class="contact-button" style="position: absolute; right: 20px; top:5px;" href="https://wa.me/237653586943">Kontaktieren Sie mich</a>
+    </div>
+
+    <div class="section section-grise1" style="padding-top:20px">
+        <a class="portfolio-back" href="Ubuntu.html">👈🏽Zurück </a>
+        <div class="separateur" style="margin-top:-12px;"></div>
+        <h1 class="portfolio">Identity & Access Management (Active Directory)</h1>
+        <h2 class="portfolio">Windows Servers<br><br></h2>
+    </div>
+
+    <div class="section">
+        <div class="texte-avec-ligne-verticale">
+            <div class="project-container">
+                <h3 style="color: #2c3e50;">Administration und Netzwerkkonfiguration von Windows Server 2022</h3>
+                <p>
+                    <strong>Beschreibung:</strong>
+                    In diesem Teilprojekt habe ich <strong>Windows Server 2022</strong> als zentralen Baustein meiner Infrastruktur aufgesetzt. 
+                    Besonderes Augenmerk lag auf der Überwindung kritischer Installationshürden und der physischen Netzwerkanbindung.
+                </p>
+                <p><strong>Wichtigste technische Schritte:</strong></p>
+                <ul style="line-height: 1.8;">
+                    <li>
+                        <strong>Statische IP-Konfiguration:</strong> Manuelle Zuweisung der IP-Adresse (<strong>10.0.0.10</strong>), um eine stabile Kommunikation im isolierten LAN-Segment hinter der pfSense-Firewall sicherzustellen.
+                    </li>
+                    <li>
+                        <strong>Fortgeschrittenes Troubleshooting (Registry):</strong> Behebung eines kritischen Installationsfehlers durch manuelle Anpassung des Registry-Werts <strong>"ChildCompletion"</strong> von 1 auf 3, um das System-Setup erfolgreich abzuschließen.
+                    </li>
+                    <li>
+                        <strong>Hardware-Migration & Performance:</strong> Identifikation eines HDD-Defekts und erfolgreiche Migration der gesamten Umgebung auf ein <strong>SSD-Laufwerk</strong>, kombiniert mit der Aktivierung des virtuellen Kabels in VirtualBox zur Sicherstellung der physischen Konnektivität.
+                    </li>
+                    <li>
+                        <strong>Routing-Validierung:</strong> Einsatz von <code>tracert</code>-Analysen, um zu beweisen, dass der gesamte Datenverkehr sicher über das pfSense-Gateway (<strong>10.0.0.1</strong>) geleitet wird.
+                    </li>
+                </ul>
+                <p>
+                    <strong>Ergebnis:</strong>
+                    Durch systematisches Troubleshooting wurde eine hochperformante Server-Basis geschaffen. Das System ist nun vollständig redundant auf SSD gespeichert und bildet mit 0% Paketverlust das Fundament für die hybride Domänenstruktur.
+                </p>
+                <a href="DEIN_YOUTUBE_LINK_HIER" target="_blank" class="youtube-link">
+                    <i class="fab fa-youtube"></i>
+                    „Live-Demo: Server-Setup, Registry-Fix & Routing-Test“
+                </a>
+            </div>
+
+            <br><br><br><br><br>
+
+            <div class="project-container">
+                <h3 style="color: #2c3e50;">Implementierung von Active Directory & Hybrid-DNS Integration</h3>
+                <p>
+                    <strong>Beschreibung:</strong><br>
+                    Der Höhepunkt der Infrastruktur ist die Einrichtung des zentralen <strong>Identitätsmanagements</strong> und die herstellerübergreifende Kommunikation zwischen Windows und Linux.
+                </p>
+                <br>
+                <p><strong>Wichtigste technische Schritte:</strong></p>
+                <ul style="line-height: 1.8;">
+                    <li>
+                        <strong>Domänen-Promotion (AD DS):</strong> Heraufstufung zum Domänencontroller für die Gesamtstruktur <strong>jordan.local</strong> zur zentralen Verwaltung von IT-Ressourcen.
+                    </li>
+                    <br>
+                    <li>
+                        <strong>DNS-Hybrid-Konfiguration:</strong> Zusammenarbeit mit der pfSense-Firewall über <strong>Domain Overrides</strong>, um DNS-Anfragen von Ubuntu-Clients nahtlos an den Active Directory DNS-Server aufzulösen.
+                    </li>
+                    <br>
+                    <li>
+                        <strong>Linux-Integration (Netplan):</strong> Anbindung von Ubuntu-Servern über die CLI mittels <strong>networkd-Renderer</strong>, um eine konsistente Namensauflösung innerhalb der Windows-Domäne zu erreichen.
+                    </li>
+                    <br>
+                    <li>
+                        <strong>Sicherheits-Validierung:</strong> Durchführung von <code>nslookup</code>-Tests über das pfSense-Interface, um die korrekte Weiterleitung lokaler Domänen-Anfragen zu verifizieren.
+                    </li>
+                </ul>
+                <br>
+                <p>
+                    <strong>Ergebnis:</strong><br>
+                    Mit der aktiven Domäne <strong>jordan.local</strong> und der erfolgreichen Integration von Linux-Clients ist eine professionelle, hybride Unternehmensumgebung entstanden. Diese Architektur beweist meine Fähigkeit, komplexe DNS- und Routing-Szenarien eigenständig zu lösen.
+                </p>
+                <a href="DEIN_YOUTUBE_LINK_HIER" target="_blank" class="youtube-link">
+                    <i class="fab fa-youtube"></i>
+                    „Live-Demo: AD-Promotion & erfolgreiche Linux-Integration via DNS-Override“
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="frame">
+            <p class="frame-title">Sprechen wir über die Ausbildung in Deutschland </p>
+            <table style="width: 100%">
+                <tr>
+                    <td valign="top" align="center"><img src="Mein Bild3.jpeg" style="max-width: 100%; height: auto; border-radius: 8px;"></td>
+                    <td>
+                        <div class="texte-avec-ligne-verticale" style="margin-left: 20px">
+                            <p>
+                                Möchten Sie mit mir sprechen, um mir ein Vorstellungsgespräch zu ermöglichen?
+                                <br><br>
+                                <a href="mailto:wandji009@gmail.com">Kontaktieren Sie mich bitte per E-Mail</a> Oder direkt telefonisch. <br>
+                                <a href="https://wa.me/237653586943">+237 653 58 69 43</a>
+                            </p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div style="text-align: right; padding-top: 50px; padding-right: 20px;">
+            <a href="Pfsense.html" style="text-decoration: underline; font-weight: bold; color: orange;">
+                Nächste Seite. 👉🏾
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

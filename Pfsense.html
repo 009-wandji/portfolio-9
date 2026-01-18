@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netzwerksicherheit & Firewall-Konfiguration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="portfolio-header">
+        <div class="texte-avec-ligne-verticale" style="margin-left:16px; margin-top: 22px; height:45px">
+            <p class="portfolio-header-title">wandji jordan</p>
+        </div> 
+        <a class="contact-button" style="position: absolute; right: 20px; top:5px;" href="https://wa.me/237653586943">Kontaktieren Sie mich</a>
+    </div>
+
+    <div class="section section-grise1" style="padding-top:20px">
+        <a class="portfolio-back" href="Windows Servers.html">👈🏽Zurück </a>
+        <div class="separateur" style="margin-top:-12px;"></div>
+        <h1 class="portfolio">Netzwerksicherheit & Firewall-Konfiguration</h1>
+        <h2 class="portfolio">Pfsense</h2>
+    </div>
+
+    <div class="section">
+        <div class="texte-avec-ligne-verticale">
+            <div class="project-container">
+                <h3 style="color: #2c3e50;">Implementierung einer Netzwerk-Firewall mit pfSense</h3>
+                <p>
+                    <strong>Beschreibung:</strong>
+                    Um die Sicherheit und Interoperabilität der gesamten Infrastruktur zu gewährleisten, habe ich eine dedizierte Firewall-Lösung auf Basis von <strong>pfSense (FreeBSD)</strong> implementiert. 
+                    Dieses System fungiert als intelligentes Gateway, das den Datenverkehr zwischen dem LAN, dem Internet (WAN) und dem Windows-Domänencontroller zentral steuert.
+                </p>
+                <p><strong>Wichtigste technische Schritte:</strong></p>
+                <ul style="line-height: 1.8;">
+                    <li>
+                        <strong>Interface-Konfiguration:</strong> Einrichtung der WAN-Schnittstelle zur Internetanbindung und Konfiguration der LAN-Schnittstelle mit der statischen Gateway-Adresse <strong>10.0.0.1</strong>.
+                    </li>
+                    <li>
+                        <strong>Hybrides DNS-Routing:</strong> Implementierung von <strong>DNS Domain Overrides</strong>. Dies ermöglicht es, Anfragen für die lokale Domäne (<em>jordan.local</em>) gezielt an den Windows-Server (10.0.0.10) weiterzuleiten, während externe Anfragen direkt aufgelöst werden.
+                    </li>
+                    <li>
+                        <strong>Netzwerk-Troubleshooting:</strong> Lösung von Konnektivitätsproblemen durch präzise Konfiguration der virtuellen Netzwerkschnittstellen und Validierung der Routing-Tabellen über die <strong>pfSense-Shell (CLI)</strong>.
+                    </li>
+                    <li>
+                        <strong>Konnektivitäts-Validierung:</strong> Überprüfung der Routing-Integrität durch systemübergreifende Ping-Tests mit <strong>0% Paketverlust</strong>, was eine stabile Verbindung für hybride Clients (Windows & Linux) garantiert.
+                    </li>
+                </ul>
+                <p>
+                    <strong>Ergebnis:</strong>
+                    Durch den Einsatz von pfSense wurde ein professioneller <strong>Netzwerk-Perimeter</strong> geschaffen, der als Brücke zwischen Linux- und Windows-Systemen dient. Dieses Setup beweist meine fundierten Kenntnisse in <strong>Netzwerkarchitektur, Firewalling und der Orchestrierung hybrider Umgebungen</strong>.
+                </p>
+
+                <a href="DEIN_YOUTUBE_LINK_HIER" target="_blank" class="youtube-link">
+                    <i class="fab fa-youtube"></i>
+                    „Live-Demo: Absicherung des Netzwerks & Hybrides DNS-Routing mit pfSense“
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="frame">
+            <p class="frame-title">Sprechen wir über die Ausbildung in Deutschland </p>
+            <table style="width: 100%">
+                <tr>
+                    <td valign="top" align="center">
+                        <img src="Mein Bild3.jpeg" style="max-width: 100%; height: auto; border-radius: 8px;">
+                    </td>
+                    <td>
+                        <div class="texte-avec-ligne-verticale" style="margin-left: 20px">
+                            <p>
+                                Möchten Sie mir ein Vorstellungsgespräch ermöglichen?
+                                <br><br>
+                                <a href="mailto:wandji009@gmail.com">Kontaktieren Sie mich bitte per E-Mail</a> Oder direkt telefonisch. <br>
+                                <a href="https://wa.me/237653586943">+237 653 58 69 43</a>
+                            </p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div style="text-align: right; padding-top: 50px; padding-right: 20px;">
+            <a href="Portfolio-Zusammenfassung.html" style="text-decoration: underline; font-weight: bold; color: orange;">
+                Nächste Seite. 👉🏾
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
